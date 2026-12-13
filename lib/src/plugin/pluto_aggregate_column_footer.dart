@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:intl/intl.dart';
 import 'package:pluto_grid/pluto_grid.dart';
 
@@ -251,6 +251,7 @@ class PlutoAggregateColumnFooterState
           case PlutoAggregateColumnIterateRowType.filteredAndPaginated:
             return r.type.group.children.iterator;
         }
+        return null;
       },
     );
   }
